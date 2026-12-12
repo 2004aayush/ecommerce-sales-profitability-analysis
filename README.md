@@ -126,4 +126,4 @@ ecommerce-sales-profitability-analysis/
 ## Author
 
 **Aayush Adey**
-GitHub: [2004aayush](https://github.com/2004aayush) | LinkedIn: [your-linkedin-link] | Email: [your-email]
+GitHub: [2004aayush](https://github.com/2004aayush) | LinkedIn: [Aayush](https://www.linkedin.com/in/aayush-adey/) | Email: (aayushadey2004@gmail.com)
