@@ -1,0 +1,25 @@
+product_id,product_name,category,cost_price,list_price
+P001,Laptop,Electronics,42000,55000
+P002,Smartphone,Electronics,18000,25000
+P003,Headphones,electronics,1200,2200
+P004,Smartwatch,electronics,2500,4500
+P005,Monitor,Electronics,9000,14000
+P006,Keyboard,Electronics,700,1500
+P007,Running Shoes, Fashion ,1400,2800
+P008,Jeans, Fashion ,900,1800
+P009,T-Shirt,Fashion,350,800
+P010,Jacket,Fashion,1200,2600
+P011,Backpack,Fashion,800,1800
+P012,Coffee Maker,Home,2200,4500
+P013,Mixer Grinder,Home,2800,5200
+P014,Bedsheet,Home,500,1200
+P015,Table Lamp,Home,450,1100
+P016,Office Chair,Home,5000,9000
+P017,Face Wash,Beauty,180,450
+P018,Shampoo,Beauty,220,550
+P019,Perfume,Beauty,900,2200
+P020,Skin Care Kit,Beauty,700,1800
+P021,Cookware Set,Kitchen,1600,3500
+P022,Water Bottle,Kitchen,250,700
+P023,Lunch Box,Kitchen,300,900
+P024,Air Fryer,Kitchen,3500,6500
